@@ -1,0 +1,5 @@
+# Replace YOUR-DEPLOYED-DOMAIN before publishing
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR-DEPLOYED-DOMAIN/sitemap.xml
